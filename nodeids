@@ -1,0 +1,11 @@
+[
+  "tests/test_api_flow.py::test_end_to_end_fastapi_forensic_flow",
+  "tests/test_copy_id.py::test_copy_detector_classifies_exact_similar_and_none",
+  "tests/test_hashing.py::test_perceptual_hashes_robust_to_resize_and_distinct_for_unrelated",
+  "tests/test_hashing.py::test_sha256_deterministic_and_sensitive",
+  "tests/test_tampering.py::test_tampering_detects_copymove_and_reference_diff",
+  "tests/test_video_and_pdf.py::test_video_frame_extraction_and_pdf_generation",
+  "tests/test_watermarking.py::test_dwt_dct_embed_and_lossless_extract",
+  "tests/test_watermarking.py::test_dwt_dct_survives_jpeg_recompression",
+  "tests/test_watermarking.py::test_unwatermarked_image_does_not_false_positive"
+]
